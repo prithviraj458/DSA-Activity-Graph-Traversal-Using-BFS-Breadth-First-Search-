@@ -1,0 +1,7 @@
+# Compiled C artifacts
+*.o
+*.obj
+*.exe
+*.out
+bfs_graph
+a.out
